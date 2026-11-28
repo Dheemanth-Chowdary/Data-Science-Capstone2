@@ -1,0 +1,7 @@
+Feature_Set,Model,Observations,Cities,Accuracy,Macro_F1,Weighted_F1,Balanced_Accuracy,MAE,RMSE,R2
+AQI_Assisted,CatBoost,4878,26,0.7784,0.6712,0.776,0.6456,20.148,46.2868,0.736
+AQI_Assisted,LightGBM,4878,26,0.746,0.6487,0.7477,0.6518,19.8556,46.2035,0.7369
+AQI_Assisted,Persistence_Baseline,9756,26,0.7663,0.6912,0.7666,0.6904,20.8672,43.0827,0.7712
+Pollutant_Only,CatBoost,4878,26,0.7589,0.6619,0.7558,0.6286,21.6685,47.5902,0.7209
+Pollutant_Only,LightGBM,4878,26,0.7265,0.6339,0.7279,0.637,21.234,46.8342,0.7297
+Pollutant_Only,Persistence_Baseline,9756,26,0.7663,0.6912,0.7666,0.6904,20.8672,43.0827,0.7712

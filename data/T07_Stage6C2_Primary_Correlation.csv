@@ -1,0 +1,7 @@
+Metric,Cities,Partial_Spearman_Rho,Bootstrap_CI_Lower,Bootstrap_CI_Upper,Corrected_P_Value,Corrected_FDR_P,Corrected_FDR_Significant_005,Control_Variable,Degrees_of_Freedom,P_Value_Method
+Accuracy,23,-0.5985,-0.8286,-0.2196,0.0033,0.0065,True,log1p(pre-cutoff historical observations),20,Two-sided partial-correlation t-test; df = n - 3
+Balanced_Accuracy,23,-0.1894,-0.6027,0.2917,0.3985,0.3985,False,log1p(pre-cutoff historical observations),20,Two-sided partial-correlation t-test; df = n - 3
+MAE,23,0.8174,0.5983,0.9109,0.0,0.0,True,log1p(pre-cutoff historical observations),20,Two-sided partial-correlation t-test; df = n - 3
+Macro_F1,23,0.3892,-0.1421,0.7946,0.0734,0.1056,False,log1p(pre-cutoff historical observations),20,Two-sided partial-correlation t-test; df = n - 3
+R2,23,0.3723,-0.125,0.7516,0.088,0.1056,False,log1p(pre-cutoff historical observations),20,Two-sided partial-correlation t-test; df = n - 3
+RMSE,23,0.8166,0.593,0.911,0.0,0.0,True,log1p(pre-cutoff historical observations),20,Two-sided partial-correlation t-test; df = n - 3
